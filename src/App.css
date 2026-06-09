@@ -1,0 +1,10 @@
+.pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 24px;
+}
+
+.pokemon-title {
+    text-transform: capitalize;
+}

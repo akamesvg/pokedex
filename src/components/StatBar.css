@@ -1,0 +1,21 @@
+.stat {
+    display: grid;
+    grid-template-columns: 120px 40px 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    width: 50%
+}
+
+.stat-bar-bg {
+    height: 8px;
+    background-color: #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.stat-bar-fill {
+    height: 100%;
+    background-color: #4caf50;
+    border-radius: 4px;
+}
